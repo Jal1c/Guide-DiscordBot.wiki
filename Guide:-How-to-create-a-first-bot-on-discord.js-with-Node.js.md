@@ -156,7 +156,7 @@ bot.on('messageCreate', message => {
 
 - **Select `In-app Authorization`**
 
-![image](https://user-images.githubusercontent.com/92126223/170270695-dcd08d00-77f4-4012-a68e-6a9c15131b77.png)
+![image](https://user-images.githubusercontent.com/92126223/170288128-af4fe5bb-6bd2-4508-901d-925e95da07ea.png)
 
 - **Then choose `bot` and permissions**
 
